@@ -1,0 +1,9 @@
+import time
+import datetime
+
+print("Wait for it...")
+time.sleep(1)
+print("Done!")
+
+today = datetime.date.today()
+print(today)
